@@ -6,4 +6,4 @@ imbalanced-learn==0.14.2
 numpy==2.4.6
 psycopg[binary]
 evidently==0.7.21
-pyarrow==25.0.1
+pyarrow==26.0.1
